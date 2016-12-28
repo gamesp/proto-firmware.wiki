@@ -1,6 +1,6 @@
 # Introduction
 
-Documentation for the code and hardware of the Erasmus+ project: "**GAMESP**: Physical and Virtual Games for education and social insertion of intellectually handicapped people".
+Documentation for the **firmware and hardware** of the Erasmus+ project: "**GAMESP**: Physical and Virtual Games for education and social insertion of intellectually handicapped people".
 
 The promoter of the project is:
 * [Dirección Xeral de Educación, FP e Innovación Educativa](http://www.edu.xunta.es/fp/)
